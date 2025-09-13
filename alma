@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alma's Group Home</title>
+  <style>
+    :root{--navy:#14375a;--beige:#fbf6f0;--muted:#5b6b78}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, Helvetica, Arial; margin:0; color:var(--navy); background:var(--beige)}
+    .container{max-width:1080px;margin:0 auto;padding:18px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:46px;height:46px;border-radius:8px;background:var(--navy);display:inline-block}
+    h1{font-size:1.6rem;margin:0}
+    nav a{margin-left:12px;color:var(--navy);text-decoration:none;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:20px;align-items:center;padding:18px 0}
+    .hero-copy h2{font-size:1.4rem;margin:0 0 10px}
+    .hero-copy p{margin:0 0 14px;color:var(--muted)}
+    .cta{display:inline-block;background:var(--navy);color:white;padding:10px 16px;border-radius:8px;text-decoration:none}
+    .hero-img img{width:100%;height:auto;border-radius:12px;display:block}
+
+    /* Features */
+    .features{display:flex;gap:12px;margin:22px 0;flex-wrap:wrap}
+    .card{background:white;padding:14px;border-radius:10px;flex:1;min-width:220px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    .card h3{margin:0 0 8px}
+    .card p{margin:0;color:var(--muted)}
+
+    /* Contact */
+    .contact{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:18px 0}
+    .contact .info{flex:1}
+    .phone{font-weight:700}
+
+    footer{padding:18px 0;color:var(--muted);font-size:.95rem}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .hero-img{order:-1}
+      header{padding-bottom:6px}
+      h1{font-size:1.2rem}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <span class="logo" aria-hidden="true"></span>
+        <div>
+          <h1>Alma's Group Home</h1>
+          <div style="font-size:.85rem;color:var(--muted)">Compassionate care for your loved ones</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#visit">Visit</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Welcome">
+        <div class="hero-copy">
+          <h2>Safe, comfortable, family-like care</h2>
+          <p>24/7 caring staff • Healthy meals • Daily activities • Peace of mind for families.</p>
+          <a class="cta" href="#contact">Book a Tour</a>
+        </div>
+        <div class="hero-img">
+          <!-- Replace the src / srcset with your actual images (desktop & mobile). -->
+          <picture>
+            <source media="(max-width:880px)" srcset="images/hero-mobile.jpg">
+            <img src="images/hero-desktop.jpg" alt="Smiling elderly couple sitting together">
+          </picture>
+        </div>
+      </section>
+
+      <section id="services">
+        <div class="features">
+          <div class="card">
+            <h3>24/7 Caring Staff</h3>
+            <p>Professional caregivers provide round-the-clock support and companionship.</p>
+          </div>
+          <div class="card">
+            <h3>Healthy Meals</h3>
+            <p>Nutritious, home-style meals prepared daily to meet dietary needs.</p>
+          </div>
+          <div class="card">
+            <h3>Daily Activities</h3>
+            <p>Social and physical activities to keep residents engaged and happy.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="visit">
+        <div style="background:white;padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.05);margin-bottom:18px">
+          <h3 style="margin-top:0">Why Choose Alma's</h3>
+          <ul style="margin:8px 0 0;padding-left:18px;color:var(--muted)">
+            <li>Trusted by families in the community</li>
+            <li>Professional, reliable, and loving care</li>
+            <li>Affordable monthly options</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <div class="info">
+          <div style="font-size:1.05rem;font-weight:700">Schedule a tour or call us</div>
+          <div class="phone">(555) 123-4567</div>
+          <div style="color:var(--muted);margin-top:6px">123 Main Street, Your City • Open Mon–Sun</div>
+        </div>
+        <div>
+          <a class="cta" href="tel:+15551234567">Call Now</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div>© <strong>Alma's Group Home</strong></div>
+        <div style="color:var(--muted)">Alma’s Group Home — Caring for Elders, Supporting Families</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
